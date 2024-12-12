@@ -1,5 +1,3 @@
-# Resources used to make up Cyrus Programming Language
-
 The Cyrus programming language, while fictional, draws inspiration from a variety of real-world resources and concepts. Its design likely incorporates elements from existing programming paradigms like imperative, object-oriented, and functional programming, potentially borrowing syntax or features from languages such as Go, Rust, Cyrstal, C, CommonLISP, or others.
 
 The creators might have studied compiler construction principles, using resources like the "Writing interpreter in Go" or LLVM documentation to inform the language's compilation process.
