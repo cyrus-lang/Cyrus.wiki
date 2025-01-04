@@ -6,11 +6,17 @@ Formal language theory, including grammars could have played a role in defining 
 
 Here is the list of resources used to make up Cyrus programming language:
 
+- [Main documentation of the gccjit](https://gcc.gnu.org/onlinedocs/jit/)
 - [Book] Writing an Interpreter in Go Book by Thorsten Ball
+- [Book] Getting Started with LLVM Core Libraries
 - LLVM official documentation
 - Inspired a lot of Rust Lang's robust compiler and it's wide AST.
 - [A very small C interpreter](https://github.com/jpoirier/picoc)
 - [Writing a interpreter in C](https://www.youtube.com/watch?v=sCDsMc61iWM&list=PLbxut1xyrkCZ-9d_03G0KBU4uh782J1eN)
 - [ENV & scope desing from scratch](https://www.youtube.com/watch?v=uwKnc4w15nk&list=PL_2VhOvlMk4UHGqYCLWc6GO8FaPl8fQTh&index=5)
-
-
+- [Source Code] Gleam Lang 
+- [Source Code] Roc Lang 
+- [Source Code] Ola Lang 
+- [Source Code] Molten Lang 
+- [Source Code] Ruby Lang 
+- [Source Code] Crystal Lang
